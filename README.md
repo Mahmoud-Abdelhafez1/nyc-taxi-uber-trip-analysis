@@ -4,6 +4,8 @@
 ![Pandas](https://img.shields.io/badge/Pandas-EDA%20%26%20Cleaning-150458.svg)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib%20%26%20Seaborn-Visualizations-orange.svg)
 
+**Interactive Case Study:** [View on Portfolio Website](https://mahmoud-abdelhafez1.github.io/mahmoud-portfolio/projects/nyc-taxi-analysis.html)
+
 ---
 
 ## 1. Project Overview
