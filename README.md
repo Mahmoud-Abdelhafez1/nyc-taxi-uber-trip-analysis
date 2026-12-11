@@ -52,7 +52,7 @@ From the **`98,315`** validated trips:
 - **Average Fare:** **`$13.18`** | **Average Fare per Mile:** **`$6.03`**
 - **Average Distance:** **`3.04 miles`** | **Average Duration:** **`14.33 minutes`**
 - **Payment Mix:** Credit cards account for **`66.7%`** of trips, with an average credit-card tip of **`20.84%`**.
-- **Strongest Fare Drivers:** Trip distance (`r = 0.89`) and trip duration (`r = 0.82`) strongly correlate with `fare_amount`, whereas `passenger_count` (`r = 0.01`) has virtually no effect on fare.
+- **Strongest Fare Drivers:** Trip distance (`r = 0.95`) and trip duration (`r = 0.85`) strongly correlate with `fare_amount`, whereas `passenger_count` (`r = 0.01`) has virtually no effect on fare.
 
 ## 9. Business Recommendations
 - **Encourage Digital Payments:** Credit card trips consistently capture tipping data (`20.84%` avg tip) and streamline settlement compared to cash (`~33%` of trips).
